@@ -1,0 +1,29 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Hurtless",
+    "description": "Reduce the damage you receive from the world and focus on exploration and creativity.",
+    "uuid": "85c5cde9-1f4b-4588-af5a-910022b34faa",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 21, 130]
+  },
+  "modules": [
+    {
+      "description": "My Resource Pack",
+      "type": "resources",
+      "uuid": "18909db3-f315-491a-a152-b8e8a8bc59c5",
+      "version": [1, 0, 0]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "88b1326c-e0ad-4e0d-9966-c1872918c942",
+      "version": [1, 0, 0]
+    }
+  ],
+  "metadata": {
+    "generated_with": {
+      "mctoolscli": ["0.15.2"]
+    }
+  }
+}

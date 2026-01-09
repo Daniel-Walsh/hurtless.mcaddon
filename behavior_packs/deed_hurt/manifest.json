@@ -1,0 +1,31 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Hurtless",
+    "description": "Reduce the damage you receive from the world and focus on exploration and creativity.",
+    "uuid": "88b1326c-e0ad-4e0d-9966-c1872918c942",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 21, 130]
+  },
+  "modules": [
+    {
+      "description": "Script resources",
+      "language": "javascript",
+      "type": "script",
+      "uuid": "4728ed47-a7c3-44cc-b5b6-832e85e427d3",
+      "version": [1, 0, 0],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": [2, 4, 0]
+    }
+  ],
+  "metadata": {
+    "generated_with": {
+      "mctoolscli": ["0.15.2"]
+    }
+  }
+}

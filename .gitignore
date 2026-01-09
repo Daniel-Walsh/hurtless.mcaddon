@@ -1,0 +1,50 @@
+# Node.js dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json  # Optional: ignore if you prefer yarn or pnpm; otherwise commit it
+yarn.lock
+pnpm-lock.yaml
+
+# TypeScript build output
+dist/
+build/
+out/
+*.js  # Generated JavaScript files from TypeScript (common in Minecraft scripting projects)
+*.js.map  # Source maps
+*.tsbuildinfo  # TypeScript incremental build info
+
+# Editor and IDE files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Logs and caches
+logs/
+*.log
+.npm
+.cache/
+
+# Optional: Minecraft development specific
+# If you have symlinks or copies to Minecraft's com.mojang folders, ignore those
+development_behavior_packs/
+development_resource_packs/
+com.mojang/
+
+# Temporary build artifacts or test packs
+*.mcpack
+*.zip  # If you generate zip packs for distribution
