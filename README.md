@@ -50,7 +50,7 @@ Edit the source code:
 - Minecraft Bedrock Edition 1.21.30+ (uses `@minecraft/server` module)
 - Works in singleplayer, Realms, and dedicated servers
 - Multiplayer compatible
-- No resource pack required
+- Works with popular addons like Actions & Stuff and Realismcraft
 
 ## Source & Downloads
 
