@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "productName": "Hurtless",
   "description": "Reduce the damage you receive from the world and focus on exploration and creativity.",
+  "author": "Dan Walsh (aka Deedubbs)",
   "private": true,
   "devDependencies": {
     "@minecraft/core-build-tasks": "^5.5.0",
