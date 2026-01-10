@@ -22,6 +22,7 @@
     }
   ],
   "metadata": {
+    "authors": ["Dan Walsh (aka Deedubbs)"],
     "generated_with": {
       "mctoolscli": ["0.15.2"]
     }
