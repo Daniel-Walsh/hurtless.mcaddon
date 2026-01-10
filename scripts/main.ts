@@ -14,14 +14,14 @@ function ensureResistance(player: Player) {
   }
 }
 
-// Apply/maintain on spawn/rejoin/respawn
+// Apply the effect on spawn/rejoin/respawn
 world.afterEvents.playerSpawn.subscribe((event) => {
   system.runTimeout(() => ensureResistance(event.player), 20);
 });
 
-// Maintenance (covers milk clear—rare)
+// Re-apply on an interval timer (covers rare clears, like drinking milk)
 system.runInterval(() => {
   for (const player of world.getPlayers()) {
     ensureResistance(player);
   }
-}, 200); // Every 10 seconds
+}, 200); // 20 ticks per second; 200 ÷ 20 = 10 seconds
