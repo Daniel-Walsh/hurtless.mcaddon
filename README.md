@@ -1,4 +1,8 @@
 <p align="center">
+  <img width="128" height="128" alt="pack icon" src="https://raw.githubusercontent.com/Daniel-Walsh/hurtless.mcaddon/refs/heads/main/behavior_packs/deed_hurt/pack_icon.png" />
+</p>
+
+<p align="center">
   <img width="604" height="104" alt="logo" src="https://github.com/user-attachments/assets/ac18791c-2a07-485f-b623-dfa341976bbe" />
 </p>
 
