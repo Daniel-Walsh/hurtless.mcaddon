@@ -25,6 +25,7 @@
   ],
   "metadata": {
     "authors": ["Dan Walsh (aka Deedubbs)"],
+    "license": "MIT",
     "generated_with": {
       "mctoolscli": ["0.15.2"]
     }
