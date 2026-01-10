@@ -9,7 +9,7 @@
   },
   "modules": [
     {
-      "description": "My Resource Pack",
+      "description": "Resource pack",
       "type": "resources",
       "uuid": "18909db3-f315-491a-a152-b8e8a8bc59c5",
       "version": [1, 0, 0]
